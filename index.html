@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Signup Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>developed by fereshte akbari</h1>
+    <div class="container">
+      <div class="form-wrapper">
+        <div class="tabs">
+          <div class="tab active" id="signupTab">Sign Up</div>
+          <div class="tab" id="loginTab">Log In</div>
+        </div>
+
+        <form id="signupForm" class="form active" novalidate>
+          <div class="form-group">
+            <input type="text" id="firstName" placeholder="Name" />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="lastName" placeholder="LastName" />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="signupEmail" placeholder="Email" />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <input
+              type="password"
+              id="signupPassword"
+              placeholder="Password (min 8 chars)"
+            />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="phone" placeholder="Phone number" />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <select id="currency">
+              <option value="">Select Currency</option>
+              <option value="usd">USD</option>
+              <option value="eur">EUR</option>
+              <option value="irr">IRR</option>
+            </select>
+            <span class="error-message"></span>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="terms" />
+            <label for="terms">I accept Terms & Risk statements</label>
+          </div>
+          <button type="submit" class="btn">Sign Up</button>
+        </form>
+
+        <form id="loginForm" class="form" novalidate>
+          <div class="form-group">
+            <input type="email" id="loginEmail" placeholder="Email" />
+            <span class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <input type="password" id="loginPassword" placeholder="Password" />
+            <span class="error-message"></span>
+          </div>
+          <button type="submit" class="btn">Log In</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
